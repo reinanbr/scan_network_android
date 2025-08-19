@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">WiFi Bluetooth Scanner</string>
+    <string name="wifi_tab">WiFi</string>
+    <string name="bluetooth_tab">Bluetooth</string>
+    <string name="scan">Escanear</string>
+    <string name="pull_to_refresh">Puxe para atualizar</string>
+    <string name="no_devices_found">Nenhum dispositivo encontrado</string>
+    <string name="scanning">Escaneando...</string>
+    <string name="wifi_disabled">WiFi está desabilitado</string>
+    <string name="bluetooth_disabled">Bluetooth está desabilitado</string>
+    <string name="permissions_required">Permissões necessárias para o funcionamento</string>
+</resources>
